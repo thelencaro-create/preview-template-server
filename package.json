@@ -1,0 +1,12 @@
+{
+  "name": "preview-template-server",
+  "version": "1.0.0",
+  "description": "Cloudflare Worker – serves Excel preview templates for the Preview Generator",
+  "main": "worker.js",
+  "scripts": {
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}
